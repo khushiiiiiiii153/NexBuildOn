@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerOne | AI Career Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">CareerOne</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <button class="nav-btn" onclick="showProfile()">
+        Get Started
+    </button>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="tag">AI-POWERED CAREER PLATFORM</div>
+
+        <h1>
+            Build Your Career.<br>
+            <span>One Platform.</span>
+        </h1>
+
+        <p>
+            Discover opportunities, identify skill gaps,
+            build your resume and follow a personalized
+            career roadmap — all in one place.
+        </p>
+
+        <div class="hero-buttons">
+            <button class="primary-btn" onclick="showProfile()">
+                Start My Career Journey →
+            </button>
+
+            <button class="secondary-btn" onclick="showProfile()">
+                Explore CareerOne
+            </button>
+        </div>
+
+        <div class="hero-stats">
+            <div>
+                <strong>AI</strong>
+                <small>Career Guidance</small>
+            </div>
+
+            <div>
+                <strong>90 Days</strong>
+                <small>Personalized Roadmap</small>
+            </div>
+
+            <div>
+                <strong>1 Platform</strong>
+                <small>Complete Preparation</small>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- CAREER READINESS CARD -->
+    <div class="readiness-preview">
+
+        <div class="preview-header">
+            <span>Career Readiness</span>
+            <span class="status">● Active</span>
+        </div>
+
+        <div class="readiness-score">62%</div>
+
+        <p>AI analyzed your current profile</p>
+
+        <div class="skill-row">
+            <span>Python</span>
+            <b>85%</b>
+        </div>
+
+        <div class="bar">
+            <i style="width:85%"></i>
+        </div>
+
+        <div class="skill-row">
+            <span>DSA</span>
+            <b>45%</b>
+        </div>
+
+        <div class="bar">
+            <i style="width:45%"></i>
+        </div>
+
+        <div class="skill-row">
+            <span>React</span>
+            <b>38%</b>
+        </div>
+
+        <div class="bar">
+            <i style="width:38%"></i>
+        </div>
+
+        <div class="next-action-preview">
+            <strong>Next Best Action</strong>
+            <p>Complete 5 DSA problems today.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+<section class="features" id="features">
+
+    <div class="section-heading">
+        <span>WHAT CAREERONE OFFERS</span>
+        <h2>Everything You Need to Move Forward</h2>
+        <p>
+            From discovering opportunities to becoming
+            internship-ready.
+        </p>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <div class="feature-number">01</div>
+            <h3>Career DNA</h3>
+            <p>
+                Understand your strengths, career goal
+                and current readiness.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-number">02</div>
+            <h3>Skill Gap Analysis</h3>
+            <p>
+                Identify the skills you need to improve
+                for your target career.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-number">03</div>
+            <h3>AI Roadmap</h3>
+            <p>
+                Follow a personalized 90-day career
+                development plan.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-number">04</div>
+            <h3>Opportunity Match</h3>
+            <p>
+                Find internships and hackathons matched
+                to your skills.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-number">05</div>
+            <h3>AI Career Copilot</h3>
+            <p>
+                Get personalized answers and your
+                next best career action.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-number">06</div>
+            <h3>Resume & ATS</h3>
+            <p>
+                Build a professional resume and check
+                your ATS readiness.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROFILE SECTION -->
+<section class="profile-section" id="profile">
+
+    <div class="section-heading">
+        <span>PERSONALIZATION</span>
+        <h2>Create Your Career Profile</h2>
+        <p>
+            Tell us about yourself and let CareerOne
+            create your personalized career plan.
+        </p>
+    </div>
+
+    <div class="profile-form">
+
+        <div class="input-group">
+            <label>Your Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name">
+        </div>
+
+        <div class="input-group">
+            <label>Branch</label>
+
+            <select id="branch">
+                <option value="">Select Branch</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>AIDS</option>
+                <option>ECE</option>
+                <option>Civil</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Year</label>
+
+            <select id="year">
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Your Skills</label>
+
+            <input
+                type="text"
+                id="skills"
+                placeholder="Python, Java, SQL...">
+        </div>
+
+        <div class="input-group">
+            <label>Career Goal</label>
+
+            <select id="goal">
+                <option value="">Select Career Goal</option>
+                <option>Software Developer</option>
+                <option>AI/ML Engineer</option>
+                <option>Data Analyst</option>
+                <option>Web Developer</option>
+                <option>Cybersecurity</option>
+            </select>
+        </div>
+
+        <button
+            class="primary-btn full-btn"
+            onclick="generatePlan()">
+
+            Generate My Career Plan →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- DASHBOARD -->
+<section class="dashboard" id="dashboard">
+
+    <div class="dashboard-header">
+        <div>
+            <span class="dashboard-label">PERSONALIZED DASHBOARD</span>
+
+            <h2>
+                Welcome, <span id="studentName"></span>
+            </h2>
+
+            <p>
+                Your AI-powered career journey starts here.
+            </p>
+        </div>
+
+        <div class="dashboard-score">
+            <small>Career Readiness</small>
+            <strong>62%</strong>
+        </div>
+    </div>
+
+
+    <!-- QUICK STATS -->
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <span>Career Readiness</span>
+            <strong>62%</strong>
+            <p>Keep improving</p>
+        </div>
+
+        <div class="dashboard-card">
+            <span>Skill Gaps</span>
+            <strong>3</strong>
+            <p>Skills to improve</p>
+        </div>
+
+        <div class="dashboard-card">
+            <span>Opportunity Match</span>
+            <strong>92%</strong>
+            <p>Best match found</p>
+        </div>
+
+        <div class="dashboard-card">
+            <span>Certificates</span>
+            <strong>5</strong>
+            <p>Completed</p>
+        </div>
+
+    </div>
+
+
+    <!-- CAREER DNA -->
+    <div class="dashboard-section">
+
+        <div class="section-title">
+            <span>01</span>
+            <div>
+                <h2>Your Career DNA</h2>
+                <p>AI-powered analysis of your career profile.</p>
+            </div>
+        </div>
+
+        <div class="dna-grid">
+
+            <div class="dna-card">
+                <small>Career Goal</small>
+                <strong id="careerGoal">
+                    Software Developer
+                </strong>
+            </div>
+
+            <div class="dna-card">
+                <small>Readiness</small>
+                <strong class="purple" id="readiness">
+                    62%
+                </strong>
+            </div>
+
+            <div class="dna-card">
+                <small>Strong Skill</small>
+                <strong id="strongSkill">
+                    Python
+                </strong>
+            </div>
+
+            <div class="dna-card">
+                <small>Skill Gap</small>
+                <strong id="skillGap">
+                    DSA + React
+                </strong>
+            </div>
+
+        </div>
+
+
+        <div class="skill-analysis">
+
+            <h3>Skill Gap Analysis</h3>
+
+            <div class="analysis-row">
+                <span>Python</span>
+
+                <div class="analysis-bar">
+                    <i style="width:85%"></i>
+                </div>
+
+                <b>85%</b>
+            </div>
+
+            <div class="analysis-row">
+                <span>Java</span>
+
+                <div class="analysis-bar">
+                    <i style="width:70%"></i>
+                </div>
+
+                <b>70%</b>
+            </div>
+
+            <div class="analysis-row">
+                <span>DSA</span>
+
+                <div class="analysis-bar">
+                    <i style="width:45%"></i>
+                </div>
+
+                <b>45%</b>
+            </div>
+
+            <div class="analysis-row">
+                <span>React</span>
+
+                <div class="analysis-bar">
+                    <i style="width:38%"></i>
+                </div>
+
+                <b>38%</b>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ROADMAP -->
+    <div class="dashboard-section">
+
+        <div class="section-title">
+            <span>02</span>
+
+            <div>
+                <h2>90-Day Career Roadmap</h2>
+                <p>AI-generated plan based on your career goal.</p>
+            </div>
+        </div>
+
+
+        <div class="roadmap-grid">
+
+            <div class="roadmap-card">
+
+                <small>DAY 01 — 30</small>
+
+                <h3>Build Foundation</h3>
+
+                <p>DSA Basics</p>
+                <p>SQL Practice</p>
+                <p>Git & GitHub</p>
+
+                <div class="progress-bar">
+                    <i style="width:70%"></i>
+                </div>
+
+                <span>70% Complete</span>
+
+            </div>
+
+
+            <div class="roadmap-card">
+
+                <small>DAY 31 — 60</small>
+
+                <h3>Build Projects</h3>
+
+                <p>React Project</p>
+                <p>API Integration</p>
+                <p>Deploy Project</p>
+
+                <div class="progress-bar">
+                    <i style="width:35%"></i>
+                </div>
+
+                <span>35% Complete</span>
+
+            </div>
+
+
+            <div class="roadmap-card">
+
+                <small>DAY 61 — 90</small>
+
+                <h3>Get Internship Ready</h3>
+
+                <p>Resume + ATS</p>
+                <p>Mock Interviews</p>
+                <p>Apply for Internships</p>
+
+                <div class="progress-bar">
+                    <i style="width:10%"></i>
+                </div>
+
+                <span>10% Complete</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="next-action">
+
+            <div>
+                <small>AI RECOMMENDED NEXT STEP</small>
+
+                <h3 id="nextStep">
+                    Complete 5 DSA problems today.
+                </h3>
+            </div>
+
+            <button onclick="completeTask()">
+                Complete Task
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- OPPORTUNITIES -->
+    <div class="dashboard-section">
+
+        <div class="section-title">
+            <span>03</span>
+
+            <div>
+                <h2>AI Opportunity Match</h2>
+                <p>
+                    Opportunities matched with your Career DNA.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="opportunity-grid">
+
+            <div class="opportunity-card">
+
+                <div class="match-score">92% MATCH</div>
+
+                <h3>Software Developer Intern</h3>
+
+                <p>Tech Company · Remote</p>
+
+                <hr>
+
+                <small>WHY YOU MATCH</small>
+
+                <p>✓ Python</p>
+                <p>✓ SQL</p>
+                <p>⚠ Improve DSA</p>
+
+                <button onclick="applyOpportunity()">
+                    View Opportunity →
+                </button>
+
+            </div>
+
+
+            <div class="opportunity-card">
+
+                <div class="match-score">86% MATCH</div>
+
+                <h3>Web Development Intern</h3>
+
+                <p>Startup · Hybrid</p>
+
+                <hr>
+
+                <small>SKILL MATCH</small>
+
+                <p>✓ HTML/CSS</p>
+                <p>✓ JavaScript</p>
+                <p>⚠ Improve React</p>
+
+                <button onclick="applyOpportunity()">
+                    View Opportunity →
+                </button>
+
+            </div>
+
+
+            <div class="opportunity-card">
+
+                <div class="match-score">88% MATCH</div>
+
+                <h3>AI Innovation Hackathon</h3>
+
+                <p>Open Innovation · Online</p>
+
+                <hr>
+
+                <small>WHY YOU MATCH</small>
+
+                <p>✓ Python</p>
+                <p>✓ Problem Solving</p>
+                <p>⚠ Improve ML</p>
+
+                <button onclick="applyOpportunity()">
+                    View Opportunity →
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- AI COPILOT -->
+    <div class="dashboard-section">
+
+        <div class="section-title">
+            <span>04</span>
+
+            <div>
+                <h2>CareerOne AI Copilot</h2>
+                <p>Your personal AI career assistant.</p>
+            </div>
+        </div>
+
+
+        <div class="copilot">
+
+            <div class="chat-box" id="chatBox">
+
+                <div class="ai-message">
+                    Hi! I'm CareerOne AI.
+                    Ask me anything about your career.
+                </div>
+
+            </div>
+
+
+            <div class="chat-input">
+
+                <input
+                    type="text"
+                    id="userQuestion"
+                    placeholder="Ask: What should I learn next?">
+
+                <button onclick="askAI()">
+                    Ask AI
+                </button>
+
+            </div>
+
+
+            <div class="quick-actions">
+
+                <button onclick="quickQuestion('skill')">
+                    Find my skill gap
+                </button>
+
+                <button onclick="quickQuestion('roadmap')">
+                    What should I learn next?
+                </button>
+
+                <button onclick="quickQuestion('internship')">
+                    Am I internship ready?
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RESUME ATS -->
+    <div class="dashboard-section">
+
+        <div class="section-title">
+            <span>05</span>
+
+            <div>
+                <h2>Resume & ATS Analyzer</h2>
+                <p>Build a stronger, ATS-friendly resume.</p>
+            </div>
+        </div>
+
+
+        <div class="resume-layout">
+
+            <div class="resume-box">
+
+                <input
+                    type="text"
+                    id="resumeName"
+                    placeholder="Full Name">
+
+                <input
+                    type="text"
+                    id="resumeSkills"
+                    placeholder="Skills">
+
+                <textarea
+                    id="resumeSummary"
+                    placeholder="Career Summary"></textarea>
+
+                <textarea
+                    id="resumeProjects"
+                    placeholder="Projects"></textarea>
+
+                <button onclick="analyzeResume()">
+                    Analyze Resume
+                </button>
+
+            </div>
+
+
+            <div class="ats-result">
+
+                <small>ATS SCORE</small>
+
+                <div class="ats-score">
+                    --
+                </div>
+
+                <p>
+                    Fill your details to analyze your resume.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- PROGRESS -->
+    <div class="dashboard-section">
+
+        <div class="section-title">
+            <span>06</span>
+
+            <div>
+                <h2>Career Readiness & Progress</h2>
+                <p>Track your journey towards internship readiness.</p>
+            </div>
+        </div>
+
+
+        <div class="overall-progress">
+
+            <div>
+                <small>OVERALL CAREER READINESS</small>
+
+                <strong>74%</strong>
+
+                <div class="large-progress">
+                    <i style="width:74%"></i>
+                </div>
+
+                <p>
+                    Good progress! Keep improving your skill gaps.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="progress-grid">
+
+            <div class="progress-card">
+                <small>SKILLS</small>
+                <strong>70%</strong>
+                <p>7 / 10 skills completed</p>
+            </div>
+
+            <div class="progress-card">
+                <small>LEARNING</small>
+                <strong>65%</strong>
+                <p>6 courses completed</p>
+            </div>
+
+            <div class="progress-card">
+                <small>CERTIFICATES</small>
+                <strong>5</strong>
+                <p>Certificates earned</p>
+            </div>
+
+            <div class="progress-card">
+                <small>APPLICATIONS</small>
+                <strong>8</strong>
+                <p>Opportunities applied</p>
+            </div>
+
+        </div>
+
+
+        <div class="final-goal">
+            Next Goal: Reach <strong>80%</strong> Career Readiness
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <span>CAREERONE</span>
+
+    <h2>
+        From scattered resources<br>
+        to one intelligent career journey.
+    </h2>
+
+    <p>
+        CareerOne helps students discover opportunities,
+        identify skill gaps, prepare for placements and
+        continuously track their career progress.
+    </p>
+
+</section>
+
+
+<footer>
+    <strong>CareerOne</strong>
+    <span>AI-powered student career platform</span>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
